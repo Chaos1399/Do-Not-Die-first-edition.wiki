@@ -1,0 +1,11 @@
+The plan is to make a Dungeons and Dragons lookalike, in a retro text-based adventure style.
+My plans for the project are:
+-Have a minimalist user interface, with green text on a black background like old-school terminals
+-Allow the user to traverse through a map, interacting with many things, fighting enemies, and collecting treasures
+-Use dice roll based combat and stat checks
+-Allow the user to create, save, and delete characters
+-Make the map precedurally generated, in order to avoid repetitiveness and increase replayability
+-Allow the user to change some settings
+-Have a tutorial to show new users how to play
+-Ensure the system is robust and doesn’t break under any circumstances
+-Inject a bit of humor into a lot of it
