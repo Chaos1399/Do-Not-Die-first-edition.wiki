@@ -8,6 +8,7 @@ What's currently implemented
 -Change Settings menu
    -Player can change text speed between slow, medium, fast, and instantaneous
 -Play
+   -Each game has a randomly generated map
    -Player can move between rooms
    -Player can battle
       -Player can attack enemies
@@ -20,8 +21,12 @@ What's currently implemented
    -Inventory menu
       -Player can view inventory
       -Player can view their equipped weapon and armor
+         -Equipping a piece of armor will increase the player's armor class
+         -Equipping a weapon will increase the player's damage
       -Player can equip 1 weapon and one of each armor piece, and it is removed from the inventory
       -Player can unequip any equipped item, and it is stowed in the inventory
+         -Unequipping a piece of armor will decrease the player's armor class
+         -Unequipping a weapon will decrease the player's damage
       -If the player tries to equip an item to a used slot, will unequip the previous item
       -Player can drop items into the room
    -Player can view their stats
