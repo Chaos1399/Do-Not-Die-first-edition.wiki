@@ -1,7 +1,6 @@
 The To-do list:
 
 -Choose Map
-   -Do Not Die should generate a new map for each new game
    -Player may specify a seed to generate a map
 -Change Settings
    -Player may change text size
